@@ -9,10 +9,9 @@ Cilj vežbi je da kao tim od 3 člana savladate savremeni tok razvoja softvera k
 
 ### Podaci o timu (Popuniti pre predaje rada putem Pull Request-a)
 
-* **Član 1 (Vođa tima):** Aleksa PRAVO-PREZIME, MIR05/2026
+* **Član 1 (Vođa tima):** Aleksa Jevtić, MIR05/2026
 * **Član 2:** Ana Rakić, MIR11/2026
 * **Frontend URL (GitHub Pages):** `https://tim-anaaleksa-softver.github.io/cai-lab1-2/`
-
 * **Backend API URL (Render):** `https://cai-lab1-2.onrender.com`
 
 ---
