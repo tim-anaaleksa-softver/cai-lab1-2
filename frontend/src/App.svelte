@@ -4,6 +4,7 @@
 
 	let tasks = $state([]);
 	let newTitle = $state('');
+	let newPriority = $state('srednji');
 	let loading = $state(true);
 	let errorMsg = $state('');
 
@@ -27,7 +28,7 @@
 			const res = await fetch(API_URL, {
 				method: 'POST',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify({ title: newTitle })
+				body: JSON.stringify({ title: newTitle, priority: newPriority })
 			});
 
 			if (res.ok) {
@@ -55,6 +56,11 @@
 			placeholder="Unesite novi zadatak..."
 			style="flex: 1; padding: 0.5rem;"
 		/>
+		<select bind:value={newPriority} style="padding: 0.5rem;">
+			<option value="nizak">Nizak</option>
+			<option value="srednji">Srednji</option>
+			<option value="visok">Visok</option>
+		</select>
 		<button type="submit" style="padding: 0.5rem 1rem; cursor: pointer;">Dodaj</button>
 	</form>
 
@@ -69,6 +75,7 @@
 			{#each tasks as task (task.id)}
 				<li style="padding: 0.75rem; border-bottom: 1px solid #ddd;">
 					{task.done ? '✅' : '⏳'} {task.title}
+					{#if task.priority} <small>({task.priority})</small>{/if}
 				</li>
 			{/each}
 		</ul>
