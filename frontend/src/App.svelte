@@ -48,6 +48,7 @@
 
 <main style="max-width: 500px; margin: 2rem auto; font-family: sans-serif;">
 	<h1>Timski Task Board (Svelte 5 + PHP)</h1>
+	<p class="brojac">Ukupno zadataka: {tasks.length}</p>
 
 	<form onsubmit={addTask} style="display: flex; gap: 0.5rem; margin-bottom: 1.5rem;">
 		<input
@@ -81,3 +82,9 @@
 		</ul>
 	{/if}
 </main>
+
+<style>
+	h1 { color: #6d1a36; }
+	.brojac { font-weight: bold; color: #555; }
+	li:hover { background: #f7f2ea; }
+</style>
