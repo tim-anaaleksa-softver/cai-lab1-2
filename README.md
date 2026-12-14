@@ -1,4 +1,4 @@
-Tim: Aleksa (vođa) i Ana
+Tim: Aleksa (vođa) i Analocalhos
 # Laboratorijske vežbe: Timski razvoj (GitHub Flow) i CI/CD Deployment
 
 Cilj vežbi je da kao tim od 3 člana savladate savremeni tok razvoja softvera koristeći **GitHub organizaciju**, rad sa granama, *Pull Request*-ove, pregled koda (*Code Review*) i automatsko postavljanje aplikacije na internet (**Render** za PHP backend i **GitHub Pages** za Svelte 5 frontend).
@@ -9,7 +9,7 @@ Cilj vežbi je da kao tim od 3 člana savladate savremeni tok razvoja softvera k
 
 ### Podaci o timu (Popuniti pre predaje rada putem Pull Request-a)
 
-* **Član 1 (Vođa tima):** Aleksa Prezime, MIR05/2026
+* **Član 1 (Vođa tima):** Aleksa Jevtić, MIR05/2026
 * **Član 2:** Ana Rakić, MIR11/2026
 * **Frontend URL (GitHub Pages):** `https://tim-anaaleksa-softver.github.io/cai-lab1-2/`
 * **Backend API URL (Render):** `https://cai-lab1-2.onrender.com`
