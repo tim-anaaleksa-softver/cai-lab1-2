@@ -1,4 +1,4 @@
-Članovi tima: Ana i Aleksa
+Tim: Aleksa (vođa) i Ana
 # Laboratorijske vežbe: Timski razvoj (GitHub Flow) i CI/CD Deployment
 
 Cilj vežbi je da kao tim od 3 člana savladate savremeni tok razvoja softvera koristeći **GitHub organizaciju**, rad sa granama, *Pull Request*-ove, pregled koda (*Code Review*) i automatsko postavljanje aplikacije na internet (**Render** za PHP backend i **GitHub Pages** za Svelte 5 frontend).

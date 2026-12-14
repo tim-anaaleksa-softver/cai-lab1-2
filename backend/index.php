@@ -41,7 +41,9 @@ if ($method === 'POST') {
     $newTask = [
         'id' => time(),
         'title' => htmlspecialchars(trim($input['title']), ENT_QUOTES, 'UTF-8'),
-        'done' => false
+        'done' => false,
+        // Novo polje: prioritet zadatka (podrazumevano 'srednji')
+        'priority' => htmlspecialchars(trim($input['priority'] ?? 'srednji'), ENT_QUOTES, 'UTF-8')
     ];
 
     $tasks[] = $newTask;
